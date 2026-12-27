@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: HAITX studio — start a project
+    url: https://haitx.vercel.app/
+    about: Have a product to build, a device to prototype, or a workflow to automate? Talk to the studio.
+  - name: WhatsApp — +92 323 4670806
+    url: https://wa.me/923234670806
+    about: For business inquiries, partnerships, or anything that is not a public GitHub issue.
+  - name: Security vulnerability
+    url: https://github.com/haitxindustries/.github/blob/main/SECURITY.md
+    about: Please report security issues privately — never in a public issue.
