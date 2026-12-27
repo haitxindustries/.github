@@ -24,10 +24,10 @@
 
 | Discipline | What we do |
 | :-- | :-- |
-| **01 · Hardware** | Custom PCBs, embedded systems &amp; firmware, sensors and motor drivers, competition robotics, and bench-verified prototypes. |
-| **02 · Software** | Web platforms, iOS &amp; Android apps, desktop software, and end-to-end product engineering from architecture to launch. |
-| **03 · AI Automation** | Autonomous agents, RAG chatbots, workflow automation, data analysis, and ML models — built in code or no-code. |
-| **04 · Product &amp; Care** | Industrial design, MVP prototyping, production rollout, and ongoing engineering support as your product grows. |
+| **01&nbsp;·&nbsp;Hardware** | Custom PCBs, embedded systems &amp; firmware, sensors and motor drivers, competition robotics, and bench-verified prototypes. |
+| **02&nbsp;·&nbsp;Software** | Web platforms, iOS &amp; Android apps, desktop software, and end-to-end product engineering from architecture to launch. |
+| **03&nbsp;·&nbsp;AI&nbsp;Automation** | Autonomous agents, RAG chatbots, workflow automation, data analysis, and ML models — built in code or no-code. |
+| **04&nbsp;·&nbsp;Product&nbsp;&amp;&nbsp;Care** | Industrial design, MVP prototyping, production rollout, and ongoing engineering support as your product grows. |
 
 ## Selected work
 
@@ -97,10 +97,10 @@
 
 | Step | What happens |
 | :-- | :-- |
-| **01 · Discovery** | We map your goals, users, and technical scope across hardware, software, or AI so we know the exact right path before we build. |
-| **02 · Architecture** | Together we align on the system blueprint — schematics, interfaces, data flows, and milestones — so both lab and studio move in sync. |
-| **03 · Build &amp; test** | We work in tight sprints across PCBs, firmware, web or mobile apps, and AI pipelines, testing every piece on real hardware and live screens. |
-| **04 · Launch &amp; care** | We ship finished devices and production code, stay beside your team through rollout, and remain available for updates as your product grows. |
+| **01&nbsp;·&nbsp;Discovery** | We map your goals, users, and technical scope across hardware, software, or AI so we know the exact right path before we build. |
+| **02&nbsp;·&nbsp;Architecture** | Together we align on the system blueprint — schematics, interfaces, data flows, and milestones — so both lab and studio move in sync. |
+| **03&nbsp;·&nbsp;Build&nbsp;&amp;&nbsp;test** | We work in tight sprints across PCBs, firmware, web or mobile apps, and AI pipelines, testing every piece on real hardware and live screens. |
+| **04&nbsp;·&nbsp;Launch&nbsp;&amp;&nbsp;care** | We ship finished devices and production code, stay beside your team through rollout, and remain available for updates as your product grows. |
 
 ## The studio
 
