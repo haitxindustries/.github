@@ -6,7 +6,7 @@
   <a href="https://haitx.vercel.app/"><img src="https://img.shields.io/badge/Website-haitx.vercel.app-0a0a0a?style=flat-square&amp;labelColor=f0ebe6&amp;logo=vercel&amp;logoColor=0a0a0a" alt="Website — haitx.vercel.app"></a>&nbsp;
   <a href="mailto:haitxindustries@gmail.com"><img src="https://img.shields.io/badge/Email-haitxindustries@gmail.com-0a0a0a?style=flat-square&amp;labelColor=f0ebe6&amp;logo=gmail&amp;logoColor=0a0a0a" alt="Email — haitxindustries@gmail.com"></a>&nbsp;
   <a href="https://wa.me/923234670806"><img src="https://img.shields.io/badge/WhatsApp-%2B92%20323%204670806-0a0a0a?style=flat-square&amp;labelColor=f0ebe6&amp;logo=whatsapp&amp;logoColor=0a0a0a" alt="WhatsApp — +92 323 4670806"></a>&nbsp;
-  <a href="https://www.instagram.com/haitx.lab_official/"><img src="https://img.shields.io/badge/Instagram-@haitx.lab__official-0a0a0a?style=flat-square&amp;labelColor=f0ebe6&amp;logo=instagram&amp;logoColor=0a0a0a" alt="Instagram — @haitx.lab_official"></a>
+  <a href="https://www.instagram.com/haitx.industries"><img src="https://img.shields.io/badge/Instagram-@haitx.industries-0a0a0a?style=flat-square&amp;labelColor=f0ebe6&amp;logo=instagram&amp;logoColor=0a0a0a" alt="Instagram — @haitx.industries"></a>
 </p>
 
 <h3 align="center">We engineer hardware and software that ships.</h3>
