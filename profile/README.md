@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://haitx.vercel.app/"><img src="https://img.shields.io/badge/Website-haitx.vercel.app-0a0a0a?style=flat-square&amp;labelColor=f0ebe6&amp;logo=vercel&amp;logoColor=0a0a0a" alt="Website — haitx.vercel.app"></a>&nbsp;
   <a href="mailto:haitxindustries@gmail.com"><img src="https://img.shields.io/badge/Email-haitxindustries@gmail.com-0a0a0a?style=flat-square&amp;labelColor=f0ebe6&amp;logo=gmail&amp;logoColor=0a0a0a" alt="Email — haitxindustries@gmail.com"></a>&nbsp;
-  <a href="https://wa.me/923234670806"><img src="https://img.shields.io/badge/WhatsApp-%2B92%20323%204670806-0a0a0a?style=flat-square&amp;labelColor=f0ebe6&amp;logo=whatsapp&amp;logoColor=0a0a0a" alt="WhatsApp — +92 323 4670806"></a>&nbsp;
+  <a href="https://wa.me/923066346554"><img src="https://img.shields.io/badge/WhatsApp-%2B92%203066346554-0a0a0a?style=flat-square&amp;labelColor=f0ebe6&amp;logo=whatsapp&amp;logoColor=0a0a0a" alt="WhatsApp — +92 3066346554"></a>&nbsp;
   <a href="https://www.instagram.com/haitx.industries"><img src="https://img.shields.io/badge/Instagram-@haitx.industries-0a0a0a?style=flat-square&amp;labelColor=f0ebe6&amp;logo=instagram&amp;logoColor=0a0a0a" alt="Instagram — @haitx.industries"></a>
 </p>
 
@@ -91,7 +91,7 @@ HAITX is led by **Haroon Khalid** (founder, hardware), **Hazaifa** (software) an
   <strong>Got a device to prototype, an app to ship, or a workflow that's eating your week?</strong><br>
   Tell us about it and we'll get back to you.<br><br>
   <a href="mailto:haitxindustries@gmail.com"><strong>Email us</strong></a> &nbsp;·&nbsp;
-  <a href="https://wa.me/923234670806"><strong>WhatsApp +92 323 4670806</strong></a> &nbsp;·&nbsp;
+  <a href="https://wa.me/923066346554"><strong>WhatsApp +92 3066346554</strong></a> &nbsp;·&nbsp;
   <a href="https://haitx.vercel.app/"><strong>Visit haitx.vercel.app</strong></a>
 </p>
 

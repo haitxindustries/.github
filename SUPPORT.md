@@ -15,7 +15,7 @@ Have a product to build, a device to prototype, or a workflow to automate? We wo
 
 - **Website:** [haitx.vercel.app](https://haitx.vercel.app/)
 - **Email:** [haitxindustries@gmail.com](mailto:haitxindustries@gmail.com)
-- **WhatsApp:** [+92 323 4670806](https://wa.me/923234670806)
+- **WhatsApp:** [+92 3066346554](https://wa.me/923066346554)
 - **Instagram:** [@haitx.industries](https://www.instagram.com/haitx.industries)
 - **Location:** Lahore, Punjab, Pakistan — working worldwide.
 
