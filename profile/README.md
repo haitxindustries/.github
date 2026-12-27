@@ -1,8 +1,5 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/haitxindustries/.github/main/assets/banner-dark.svg">
-    <img src="https://raw.githubusercontent.com/haitxindustries/.github/main/assets/banner-light.svg" alt="HAITX — hardware and software engineering studio" width="100%">
-  </picture>
+  <img src="https://raw.githubusercontent.com/haitxindustries/.github/main/assets/banner.jpg" alt="Welcome to HAITX Industries — engineering ideas into reality" width="100%">
 </p>
 
 <p align="center">

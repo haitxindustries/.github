@@ -24,6 +24,5 @@ HAITX is a multidisciplinary hardware + software engineering studio in Lahore, P
 ## Working in this repository
 
 - `profile/README.md` is the source of truth for the organization profile.
-- Images used in the profile are referenced from `https://raw.githubusercontent.com/haitxindustries/.github/main/assets/...`.
-- Banners come in light and dark variants, swapped with `<picture>` and `prefers-color-scheme`.
+- The profile hero banner lives at `assets/banner.jpg` and is referenced from `https://raw.githubusercontent.com/haitxindustries/.github/main/assets/...`.
 - Community health files here are used automatically by any HAITX repository that does not define its own.
