@@ -65,10 +65,6 @@ People usually come to us with an idea on paper, a prototype that half works, or
   </tr>
 </table>
 
-<p align="center">
-  <sub>We've also done client work for <strong>AuratTech</strong>, <strong>Ever Residences</strong>, <strong>Hifazat</strong>, <strong>Light Factory</strong>, <strong>RYSE Supps</strong> and <strong>Tommy Hilfiger</strong>. <a href="https://haitx.vercel.app/#work">There's more on our site →</a></sub>
-</p>
-
 ## Open source
 
 A few things we've built and left open for anyone to use:
